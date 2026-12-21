@@ -2,7 +2,7 @@
 
 Учебный проект третьего спринта Яндекс Практикума. Это адаптивная веб-страница о том, что мешает удерживать внимание и какие привычки помогают сосредоточиться.
 
-[Репозиторий проекта на GitHub](https://github.com/KokaKara222/slozhno-sosredotochitsya-ad)
+Ссылка на репозиторий: https://github.com/KokaKara222/slozhno-sosredotochitsya-ad
 
 ## Что сделано
 
